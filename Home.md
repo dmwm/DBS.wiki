@@ -1,7 +1,7 @@
 Welcome to the DBS wiki!
 
 # How to connect a DBS server to a database 
-1. Create a set of db accounts.
+1. Create a set of db accounts, please see instructions https://cern.service-now.com/service-portal/article.do?n=KB0000829 
 * cms_x_y_owner
 * cms_x_y_admin
 * cms_x_y_writer
