@@ -19,5 +19,7 @@ You need to edit this file to create new roles and assign them the accounts you 
                  'databaseOwner' : 'cms_x_y_owner'
                 }
 `
+
 5. save DBSSecrets.py in auth/dbs
+
 6. in */config/dbs, modify DBS*.py to use the proper accounts defined DBSSecrets.py
