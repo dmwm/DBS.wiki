@@ -1,7 +1,7 @@
 Welcome to the DBS wiki!
 
-# How to create a DBS server to a database 
-1. Ask DBS to create a set of db accounts.
+# How to connect a DBS server to a database 
+1. Create a set of db accounts.
 * cms_x_y_owner
 * cms_x_y_admin
 * cms_x_y_writer
@@ -22,4 +22,4 @@ You need to edit this file to create new roles and assign them the accounts you 
 
 5. save DBSSecrets.py in auth/dbs
 
-6. in */config/dbs, modify DBS*.py to use the proper accounts defined DBSSecrets.py
+6.  in */config/dbs, modify DBS*.py to use the proper accounts defined DBSSecrets.py
